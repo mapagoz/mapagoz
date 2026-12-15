@@ -28,4 +28,4 @@ Profesional con más de 11 años de experiencia en auditoría integral de datos,
 * **Interoperabilidad:** Estructuración y verificación de archivos planos bajo estándares técnicos estrictos.
 * **Calidad del Dato:** Detección de patrones de inconsistencia y corrección de registros para garantizar la limpieza de repositorios institucionales históricos.
 
-📫 **Contacto:** mapagoz@gmail.com | [Portafolio de Proyectos](https://sites.google.com/view/mauricio-palomeque-g/)
+
